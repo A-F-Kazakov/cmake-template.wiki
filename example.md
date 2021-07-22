@@ -1,8 +1,6 @@
 # Header file `example.hpp`
 
 ``` cpp
-#include "config.hpp"
-
 namespace tmpl
 {
     namespace lib
